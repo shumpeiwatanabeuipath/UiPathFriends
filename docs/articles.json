@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28",
-  "searchWindow": "Qiita / note: 2026-05-28 - 2026-11-28; UiPath official: listed pages as of 2026-11-28",
+  "generatedAt": "2026-11-29",
+  "searchWindow": "Qiita / note: 2026-05-29 - 2026-11-29; UiPath official: listed pages as of 2026-11-29",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "パワーソリューションズ（4450）通期予想｜経常益43.7％上方修正で最高益へ、でも純利益は据え置き——UiPath減損の影｜takakun1203",
+      "author": "takakun1203",
+      "platform": "note",
+      "url": "https://note.com/takakun1203/n/n75d1fb22acf2",
+      "publishedAt": "2026-11-29",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "どんな会社か",
+      "id": "note-note-com-takakun1203-n-n75d1fb22acf2-2026-11-29"
+    },
     {
       "id": "qiita-b33b2853d8334f76e256",
       "title": "【UiPath】テストケースの自動生成",
