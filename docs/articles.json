@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29",
-  "searchWindow": "Qiita / note: 2026-05-29 - 2026-11-29; UiPath official: listed pages as of 2026-11-29",
+  "generatedAt": "2026-12-01",
+  "searchWindow": "Qiita / note: 2026-06-01 - 2026-12-01; UiPath official: listed pages as of 2026-12-01",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "[調べてみた] 主要RPA 5製品を公式情報で比較した ― 課金単位の違いと、Museの実測で見えた判断力｜Keota",
+      "author": "butterflyhead",
+      "platform": "note",
+      "url": "https://note.com/butterflyhead/n/n68237862bfb1",
+      "publishedAt": "2026-11-30",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "主要RPA 5製品と無料のRPAを公式情報で並べ、Muse のブラウザ操作の実測と比べた。課金の単位は製品ごとに違い、想定外への対応は公式情報には載っていなかった。 前提と、この比較の線引き 私の作業環境はクラウド上の仮想マシンで、AIアシスタント「Muse」が常駐している。実験",
+      "id": "note-note-com-butterflyhead-n-n68237862bfb1-2026-11-30"
+    },
     {
       "title": "パワーソリューションズ（4450）通期予想｜経常益43.7％上方修正で最高益へ、でも純利益は据え置き——UiPath減損の影｜takakun1203",
       "author": "takakun1203",
@@ -46,6 +59,20 @@
         "テスト"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / Delegate / テスト"
+    },
+    {
+      "id": "qiita-fab913486d48cf5722db",
+      "title": "【UiPath】Studio 2026.10インストーラー変更点まとめ",
+      "author": "hidecha",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hidecha/items/fab913486d48cf5722db",
+      "publishedAt": "2026-11-24",
+      "tags": [
+        "UiPath",
+        "UiPathStudio",
+        "RPA"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathStudio / RPA"
     },
     {
       "title": "UiPathからPADに移行するには・・UiPath運用思考から抜け出さないとPADは運用できない！｜AIオーケストレーション型経済の提唱者",
