@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01",
-  "searchWindow": "Qiita / note: 2026-06-01 - 2026-12-01; UiPath official: listed pages as of 2026-12-01",
+  "generatedAt": "2026-12-02",
+  "searchWindow": "Qiita / note: 2026-06-02 - 2026-12-02; UiPath official: listed pages as of 2026-12-02",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,48 @@
     }
   ],
   "articles": [
+    {
+      "id": "qiita-acf312ac562bf0f085cc",
+      "title": "UiPath Agent導入時に見落とせないLLM利用とリージョンルーティングの制御",
+      "author": "Jun96427231",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Jun96427231/items/acf312ac562bf0f085cc",
+      "publishedAt": "2026-12-02",
+      "tags": [
+        "UiPath",
+        "LLM",
+        "生成AI",
+        "Agent"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / LLM / 生成AI"
+    },
+    {
+      "title": "人材育成・スキルアップニュース（26/12/01）｜Kick＠AnyGrab｜スキルアップ・人材育成",
+      "author": "anygrab_kick",
+      "platform": "note",
+      "url": "https://note.com/anygrab_kick/n/n4e631835e355",
+      "publishedAt": "2026-12-02",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "人材育成と実務スキルに関するニュースをお届けします。今日は、教育の情報化を支える人向けの研修と、AIを使った開発を社内で実践するためのトレーニングを紹介します。 教育に関わる3者が「情報活用能力」を共通言語にする研修 ソースURL: https://prtimes.jp/main",
+      "id": "note-note-com-anygrab-kick-n-n4e631835e355-2026-12-02"
+    },
+    {
+      "id": "qiita-c9173dd1b2714abf9a01",
+      "title": "UiPath Orchestrator の新しいレイアウトを、触って慣れてフィードバックしよう",
+      "author": "tomohiroArai",
+      "platform": "Qiita",
+      "url": "https://qiita.com/tomohiroArai/items/c9173dd1b2714abf9a01",
+      "publishedAt": "2026-12-01",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator",
+        "UiPathAutomationCloud"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator / UiPathAutomationCloud"
+    },
     {
       "title": "[調べてみた] 主要RPA 5製品を公式情報で比較した ― 課金単位の違いと、Museの実測で見えた判断力｜Keota",
       "author": "butterflyhead",
@@ -45,6 +87,32 @@
       ],
       "summary": "どんな会社か",
       "id": "note-note-com-takakun1203-n-n75d1fb22acf2-2026-11-29"
+    },
+    {
+      "id": "qiita-1efb1b325338c1547d15",
+      "title": "【UiPath IXP】Communications Mining のデータセットを CLI で別テナントへ移行する（時短手順）",
+      "author": "songxz",
+      "platform": "Qiita",
+      "url": "https://qiita.com/songxz/items/1efb1b325338c1547d15",
+      "publishedAt": "2026-11-26",
+      "tags": [
+        "UiPath",
+        "IXP"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / IXP"
+    },
+    {
+      "id": "qiita-16c3175272c552b683de",
+      "title": "【UiPath IXP】Unstructured Documents のプロジェクトを CLI で別テナントへ移行する（時短手順）",
+      "author": "songxz",
+      "platform": "Qiita",
+      "url": "https://qiita.com/songxz/items/16c3175272c552b683de",
+      "publishedAt": "2026-11-26",
+      "tags": [
+        "UiPath",
+        "IXP"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / IXP"
     },
     {
       "id": "qiita-b33b2853d8334f76e256",
@@ -281,6 +349,21 @@
       ],
       "summary": "はやいもので10月が終わりました。肌寒くなってきましたね。 先日、資産運用フォーラムに参加してきました。特に印象に残ったのは、運用会社が持つIBOR（運用のためのデータ）と、信託銀行が持つABOR（会計のためのデータ）の役割分担が、これから変わっていくという議論です。データの持ち",
       "id": "note-note-com-tadaro-n-nca75c9ca79f6-2026-11-05"
+    },
+    {
+      "id": "qiita-a3dd69bd4197e225f458",
+      "title": "UiPathを初めて触ってみた",
+      "author": "hataraku_hito",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hataraku_hito/items/a3dd69bd4197e225f458",
+      "publishedAt": "2026-11-05",
+      "tags": [
+        "UiPath",
+        "RPA",
+        "自動化",
+        "初心者"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / RPA / 自動化"
     },
     {
       "id": "qiita-fabb1420b6127f30baef",
