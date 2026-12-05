@@ -21,6 +21,18 @@
   ],
   "articles": [
     {
+      "id": "qiita-435a09a52f006c1b171c",
+      "title": "【UiPath】「データ テーブルを Excel に書き込み」vs Excelのフィルター",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/435a09a52f006c1b171c",
+      "publishedAt": "2026-12-05",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
+    },
+    {
       "title": "PATH (UiPath)【FY27 Q3決算】｜もてのり✨米国株決算",
       "author": "2525mementomori",
       "platform": "note",
