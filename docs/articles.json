@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03",
-  "searchWindow": "Qiita / note: 2026-06-03 - 2026-12-03; UiPath official: listed pages as of 2026-12-03",
+  "generatedAt": "2026-12-05",
+  "searchWindow": "Qiita / note: 2026-06-05 - 2026-12-05; UiPath official: listed pages as of 2026-12-05",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,58 @@
     }
   ],
   "articles": [
+    {
+      "title": "PATH (UiPath)【FY27 Q3決算】｜もてのり✨米国株決算",
+      "author": "2525mementomori",
+      "platform": "note",
+      "url": "https://note.com/2525mementomori/n/n178a6a5512db",
+      "publishedAt": "2026-12-04",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "PATH (UiPath) が12/3(木)米国市場の取引終了後に決算発表を行っています。 ◆企業概要 UiPath (PATH) は、ロボティックプロセスオートメーション（ＲＰＡ）の開発を手がける。定型業務を自動化するソフトウェアなどを提供。生産性の低い手作業を排除し、有意義な",
+      "id": "note-note-com-2525mementomori-n-n178a6a5512db-2026-12-04"
+    },
+    {
+      "title": "AI相場と日米株｜ふくろー｜AI相場と日米株",
+      "author": "legal_fowl1448",
+      "platform": "note",
+      "url": "https://note.com/legal_fowl1448/n/n7b701882e945",
+      "publishedAt": "2026-12-04",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "【好決算が為替で帳消し】UiPathさん($PATH)、予想超えの決算で大型案件20件中17件にAIが入ってたのに、円やユーロの為替で次の売上見通しを1300万ドル削られ、時間外12%安の10ドルまで沈んだ件。 ・8〜10月の売上は4億6145万ドルで前年比12%増。予想の4億4",
+      "id": "note-note-com-legal-fowl1448-n-n7b701882e945-2026-12-04"
+    },
+    {
+      "title": "UiPath 2027年度第3四半期決算まとめ — 売上・ARRとも12%増、Q4見通しの為替逆風で時間外は下落した決算で確認すること｜AI検証ラボ",
+      "author": "gijiroku_ai_lab",
+      "platform": "note",
+      "url": "https://note.com/gijiroku_ai_lab/n/n72503ec4000a",
+      "publishedAt": "2026-12-04",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "この記事は、UiPathの2027年度第3四半期（2026年10月31日で終了）決算について、会社発表のプレスリリース（一次情報）で確認したまとめです。確認日は2026年12月4日です。投資の推奨や値動きの予想は書きません。 結論を先に書きます。売上高は4億6,100万ドルで前年",
+      "id": "note-note-com-gijiroku-ai-lab-n-n72503ec4000a-2026-12-04"
+    },
+    {
+      "title": "業務効率化AIの費用はいくら？3方式を比較して失敗を防ぐ｜【公式】株式会社MichibikuGroup｜AI×採用で工数削減",
+      "author": "michibikugroup",
+      "platform": "note",
+      "url": "https://note.com/michibikugroup/n/n1f7812317d9b",
+      "publishedAt": "2026-12-04",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "業務効率化AIの費用は、月額数千円から個別見積もりまで幅があります。重要なのは、料金の安さではなく、利用人数・処理件数・既存システムとの連携・運用支援まで含めて比較することです。 この記事では、月額制・従量課金・個別開発の違いと、中堅企業が導入前に確認すべき費用の考え方を整理しま",
+      "id": "note-note-com-michibikugroup-n-n1f7812317d9b-2026-12-04"
+    },
     {
       "id": "qiita-74cf462aaef273a5acdd",
       "title": "UiPathをLLMで開発する際にトークンを削減ツール作成した",
@@ -63,6 +115,36 @@
       "id": "note-note-com-anygrab-kick-n-n4e631835e355-2026-12-02"
     },
     {
+      "id": "qiita-f33d054b7957f4b73a42",
+      "title": "テスト設計、管理を効率化するUiPath Test Managerの主要なAI機能とは？",
+      "author": "Jun96427231",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Jun96427231/items/f33d054b7957f4b73a42",
+      "publishedAt": "2026-12-02",
+      "tags": [
+        "UiPath",
+        "テスト設計",
+        "テスト管理",
+        "テスト自動化"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / テスト設計 / テスト管理"
+    },
+    {
+      "id": "qiita-e30a49f0e608b9ede485",
+      "title": "UI変更に強いテスト自動化へ。自己修復するUiPath Healing Agentで実行と保守はどう変わる？",
+      "author": "Jun96427231",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Jun96427231/items/e30a49f0e608b9ede485",
+      "publishedAt": "2026-12-02",
+      "tags": [
+        "UiPath",
+        "テスト自動化",
+        "自動テスト",
+        "自己修復"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / テスト自動化 / 自動テスト"
+    },
+    {
       "id": "qiita-c9173dd1b2714abf9a01",
       "title": "UiPath Orchestrator の新しいレイアウトを、触って慣れてフィードバックしよう",
       "author": "tomohiroArai",
@@ -101,6 +183,21 @@
       ],
       "summary": "どんな会社か",
       "id": "note-note-com-takakun1203-n-n75d1fb22acf2-2026-11-29"
+    },
+    {
+      "id": "qiita-5e8567196a60d013f1f6",
+      "title": "【UiPath】社内業務自動化事例紹介：Maestro Flow・Coded Workflow・Coded Action App で自治体ごとに様式の異なる就労証明書の発行自動化",
+      "author": "ts_saito",
+      "platform": "Qiita",
+      "url": "https://qiita.com/ts_saito/items/5e8567196a60d013f1f6",
+      "publishedAt": "2026-11-29",
+      "tags": [
+        "UiPath",
+        "Maestro",
+        "CodedWorkflow",
+        "C#"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / Maestro / CodedWorkflow"
     },
     {
       "id": "qiita-1efb1b325338c1547d15",
