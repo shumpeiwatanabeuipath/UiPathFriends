@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05",
-  "searchWindow": "Qiita / note: 2026-06-05 - 2026-12-05; UiPath official: listed pages as of 2026-12-05",
+  "generatedAt": "2026-12-06",
+  "searchWindow": "Qiita / note: 2026-06-06 - 2026-12-06; UiPath official: listed pages as of 2026-12-06",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "UiPath Friends 九州 2026 イベントレポ - みんなで語ろうAIと自動化のこれから｜Shumpei Watanabe",
+      "author": "shumpei_w",
+      "platform": "note",
+      "url": "https://note.com/shumpei_w/n/n5c51ba0b11c9",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "みなさん、こんにちは。 渡辺俊平です。(@ShumpeiWatanabe) 本記事は、Qiita「UiPathアドベントカレンダー2026」の6日目の投稿です。 UiPath - Qiita Advent Calendar 2026 - Qiita Calendar page f",
+      "id": "note-note-com-shumpei-w-n-n5c51ba0b11c9-2026-12-06"
+    },
     {
       "id": "qiita-435a09a52f006c1b171c",
       "title": "【UiPath】「データ テーブルを Excel に書き込み」vs Excelのフィルター",
@@ -83,6 +96,21 @@
       ],
       "summary": "業務効率化AIの費用は、月額数千円から個別見積もりまで幅があります。重要なのは、料金の安さではなく、利用人数・処理件数・既存システムとの連携・運用支援まで含めて比較することです。 この記事では、月額制・従量課金・個別開発の違いと、中堅企業が導入前に確認すべき費用の考え方を整理しま",
       "id": "note-note-com-michibikugroup-n-n1f7812317d9b-2026-12-04"
+    },
+    {
+      "id": "qiita-617e39b3138455fa2a98",
+      "title": "AIの自律的な探索テストは本当か？じゃあ、自動化が難しかったUIの見た目や使いやすさをテストしてみて！",
+      "author": "Jun96427231",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Jun96427231/items/617e39b3138455fa2a98",
+      "publishedAt": "2026-12-04",
+      "tags": [
+        "UiPath",
+        "AIエージェント",
+        "自動テスト",
+        "自律エージェント"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。AIエージェント / UiPath / 自動テスト"
     },
     {
       "id": "qiita-74cf462aaef273a5acdd",
