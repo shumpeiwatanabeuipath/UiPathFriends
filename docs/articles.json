@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06",
-  "searchWindow": "Qiita / note: 2026-06-06 - 2026-12-06; UiPath official: listed pages as of 2026-12-06",
+  "generatedAt": "2026-12-08",
+  "searchWindow": "Qiita / note: 2026-06-08 - 2026-12-08; UiPath official: listed pages as of 2026-12-08",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,47 @@
     }
   ],
   "articles": [
+    {
+      "title": "UiPathの面接対策｜採用選考で評価されるポイントを徹底分析（AI面接練習付き）｜X Career",
+      "author": "xcareer",
+      "platform": "note",
+      "url": "https://note.com/xcareer/n/n450ec595d6c1",
+      "publishedAt": "2026-12-08",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "UiPathの面接で自動化の経験を話すなら、作ったロボットの数だけでなく、誰の仕事がどう変わり、例外を誰が判断するようになったかまで整理しておきましょう。定型作業のRPAから、人・AI・ロボットが関わる業務の設計まで、同社の製品と顧客事例を見ながら、仕事の理解と四つの経験に落とし",
+      "id": "note-note-com-xcareer-n-n450ec595d6c1-2026-12-08"
+    },
+    {
+      "id": "qiita-604c0d34852d3c716fa5",
+      "title": "UiPath Cartographerで業務ヒアリングからPDDを作る：備品修理申請のAS-IS／TO-BE",
+      "author": "dlrudqls99",
+      "platform": "Qiita",
+      "url": "https://qiita.com/dlrudqls99/items/604c0d34852d3c716fa5",
+      "publishedAt": "2026-12-07",
+      "tags": [
+        "UiPath",
+        "codex",
+        "ClaudeCode",
+        "Cartographer"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / codex / ClaudeCode"
+    },
+    {
+      "title": "コミュニティ活動は個人事業主の可能性を広げるのか？-九州でUiPathの仲間とつながりたくて声を上げたら、企画リーダーになっていた-｜kin",
+      "author": "kambekinu",
+      "platform": "note",
+      "url": "https://note.com/kambekinu/n/n241218b43ea1",
+      "publishedAt": "2026-12-07",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "この記事は、Qiita「UiPathアドベントカレンダー2026」の7日目の投稿です。 どうも、kinです。63歳、個人事業主です。 大学助手9年、中学保健体育教員8年、VBA約19年、UiPathと出会って9年、UiPath Friendsに参加して7年。気づけばいろいろやって",
+      "id": "note-note-com-kambekinu-n-n241218b43ea1-2026-12-07"
+    },
     {
       "title": "UiPath Friends 九州 2026 イベントレポ - みんなで語ろうAIと自動化のこれから｜Shumpei Watanabe",
       "author": "shumpei_w",
