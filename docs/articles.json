@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08",
-  "searchWindow": "Qiita / note: 2026-06-08 - 2026-12-08; UiPath official: listed pages as of 2026-12-08",
+  "generatedAt": "2026-12-09",
+  "searchWindow": "Qiita / note: 2026-06-09 - 2026-12-09; UiPath official: listed pages as of 2026-12-09",
   "sources": [
     {
       "label": "Qiita",
@@ -21,6 +21,21 @@
   ],
   "articles": [
     {
+      "id": "qiita-3eefd7377a1726e3b874",
+      "title": "【合格体験記】UiPath Automation Developer Professional（UiPath-ADPv1_JPN）",
+      "author": "Satsuma_Age",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Satsuma_Age/items/3eefd7377a1726e3b874",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "UiPath",
+        "合格体験記",
+        "資格試験",
+        "資格勉強"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。合格体験記 / UiPath / 資格試験"
+    },
+    {
       "title": "UiPathの面接対策｜採用選考で評価されるポイントを徹底分析（AI面接練習付き）｜X Career",
       "author": "xcareer",
       "platform": "note",
@@ -32,6 +47,18 @@
       ],
       "summary": "UiPathの面接で自動化の経験を話すなら、作ったロボットの数だけでなく、誰の仕事がどう変わり、例外を誰が判断するようになったかまで整理しておきましょう。定型作業のRPAから、人・AI・ロボットが関わる業務の設計まで、同社の製品と顧客事例を見ながら、仕事の理解と四つの経験に落とし",
       "id": "note-note-com-xcareer-n-n450ec595d6c1-2026-12-08"
+    },
+    {
+      "id": "qiita-3b119ee346aae0c1c214",
+      "title": "【がんばらない】極限までAIにお願いする RPA市民開発  【録画と一言だけで自動化】",
+      "author": "Hash1mo",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Hash1mo/items/3b119ee346aae0c1c214",
+      "publishedAt": "2026-12-08",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
     },
     {
       "id": "qiita-604c0d34852d3c716fa5",
@@ -62,6 +89,21 @@
       "id": "note-note-com-kambekinu-n-n241218b43ea1-2026-12-07"
     },
     {
+      "id": "qiita-3caf7656f967f9f65011",
+      "title": "主要アナリストがリーダーと評価するUiPath Test Cloud。エージェンティック テスティングはどこまで進化した？",
+      "author": "Jun96427231",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Jun96427231/items/3caf7656f967f9f65011",
+      "publishedAt": "2026-12-07",
+      "tags": [
+        "UiPath",
+        "AIエージェント",
+        "テスト自動化",
+        "UiPahTestCloud"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / AIエージェント / テスト自動化"
+    },
+    {
       "title": "UiPath Friends 九州 2026 イベントレポ - みんなで語ろうAIと自動化のこれから｜Shumpei Watanabe",
       "author": "shumpei_w",
       "platform": "note",
@@ -80,6 +122,18 @@
       "author": "Davoi",
       "platform": "Qiita",
       "url": "https://qiita.com/Davoi/items/435a09a52f006c1b171c",
+      "publishedAt": "2026-12-05",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
+    },
+    {
+      "id": "qiita-6693aab62c52b5e12d83",
+      "title": "【UiPath】「DateTime.Nowを使わないでくれ委員会」よりお知らせです",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/6693aab62c52b5e12d83",
       "publishedAt": "2026-12-05",
       "tags": [
         "UiPath"
@@ -279,6 +333,19 @@
         "C#"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / Maestro / CodedWorkflow"
+    },
+    {
+      "id": "qiita-65d93c091eea5a5e7220",
+      "title": "【UiPath】VS CodeでAutopilotを使ってみよう",
+      "author": "hidecha",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hidecha/items/65d93c091eea5a5e7220",
+      "publishedAt": "2026-11-28",
+      "tags": [
+        "UiPath",
+        "VSCode"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / VSCode"
     },
     {
       "id": "qiita-1efb1b325338c1547d15",
