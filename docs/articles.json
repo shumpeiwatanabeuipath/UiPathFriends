@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09",
-  "searchWindow": "Qiita / note: 2026-06-09 - 2026-12-09; UiPath official: listed pages as of 2026-12-09",
+  "generatedAt": "2026-12-10",
+  "searchWindow": "Qiita / note: 2026-06-10 - 2026-12-10; UiPath official: listed pages as of 2026-12-10",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,32 @@
     }
   ],
   "articles": [
+    {
+      "title": "ドリル 350 問を作っても 56% でした — Claude Code で準備したけどUiPath新試験に落ちた話｜Komi Lab.",
+      "author": "komilab",
+      "platform": "note",
+      "url": "https://note.com/komilab/n/ndd0471d322ad",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "この記事は UiPath Advent Calendar 2026 の 10 日目の記事です。 沢山の優良記事がここに…！ UiPath - Qiita Advent Calendar 2026 - Qiita Calendar page for Qiita Advent Cal",
+      "id": "note-note-com-komilab-n-ndd0471d322ad-2026-12-10"
+    },
+    {
+      "title": "【UiPath 認定資格】オートメーション デベロッパー アソシエイトの出るとこだけ○×300問！2026年度版｜直前ノート",
+      "author": "chokuzen_note",
+      "platform": "note",
+      "url": "https://note.com/chokuzen_note/n/n5812a77bbe8c",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "※最終更新日: 2026-12-10 ※この記事の対象：2026年度（2026年4月〜2027年3月）の試験 UiPath 認定資格 オートメーション デベロッパー アソシエイトの勉強を一通り終えても、Throw と Rethrow、While と Do While、In 引数と",
+      "id": "note-note-com-chokuzen-note-n-n5812a77bbe8c-2026-12-10"
+    },
     {
       "id": "qiita-3eefd7377a1726e3b874",
       "title": "【合格体験記】UiPath Automation Developer Professional（UiPath-ADPv1_JPN）",
@@ -59,6 +85,21 @@
         "UiPath"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
+    },
+    {
+      "id": "qiita-2bc87125db52a9148096",
+      "title": "Azure PipelinesとUiPath CLIで種類の違うUiPathプロジェクトをまとめてデプロイする",
+      "author": "mstgsg",
+      "platform": "Qiita",
+      "url": "https://qiita.com/mstgsg/items/2bc87125db52a9148096",
+      "publishedAt": "2026-12-08",
+      "tags": [
+        "UiPath",
+        "Git",
+        "AzureDevOps",
+        "AzurePipelines"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / Git / AzureDevOps"
     },
     {
       "id": "qiita-604c0d34852d3c716fa5",
@@ -104,6 +145,19 @@
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / AIエージェント / テスト自動化"
     },
     {
+      "id": "qiita-c2bd01285c8c90b92cd3",
+      "title": "【UiPath】Errorレベルのログはいつ自動で出力されるのか",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/c2bd01285c8c90b92cd3",
+      "publishedAt": "2026-12-07",
+      "tags": [
+        "UiPath",
+        "エラーハンドリング"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / エラーハンドリング"
+    },
+    {
       "title": "UiPath Friends 九州 2026 イベントレポ - みんなで語ろうAIと自動化のこれから｜Shumpei Watanabe",
       "author": "shumpei_w",
       "platform": "note",
@@ -115,6 +169,18 @@
       ],
       "summary": "みなさん、こんにちは。 渡辺俊平です。(@ShumpeiWatanabe) 本記事は、Qiita「UiPathアドベントカレンダー2026」の6日目の投稿です。 UiPath - Qiita Advent Calendar 2026 - Qiita Calendar page f",
       "id": "note-note-com-shumpei-w-n-n5c51ba0b11c9-2026-12-06"
+    },
+    {
+      "id": "qiita-af050d15d5b29830dd86",
+      "title": "【UiPath】「表データを抽出」アクティビティはなぜ「エラー発生時に実行を継続」をTrueに変えるのか",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/af050d15d5b29830dd86",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
     },
     {
       "id": "qiita-435a09a52f006c1b171c",
@@ -280,6 +346,21 @@
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / テスト自動化 / 自動テスト"
     },
     {
+      "id": "qiita-3e91de1ac579f0952547",
+      "title": "【UiPath】Automation Suite 2.2610.0 インストール手順 ～ AKS編",
+      "author": "hidecha",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hidecha/items/3e91de1ac579f0952547",
+      "publishedAt": "2026-12-02",
+      "tags": [
+        "UiPath",
+        "UiPathAutomationSuite",
+        "AKS",
+        "kubernetes"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathAutomationSuite / AKS"
+    },
+    {
       "id": "qiita-c9173dd1b2714abf9a01",
       "title": "UiPath Orchestrator の新しいレイアウトを、触って慣れてフィードバックしよう",
       "author": "tomohiroArai",
@@ -292,6 +373,21 @@
         "UiPathAutomationCloud"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator / UiPathAutomationCloud"
+    },
+    {
+      "id": "qiita-155f34a4081cc60d10f3",
+      "title": "【UiPath】Automation Suite 2.2610.0 インストール手順 ～ EKS編",
+      "author": "hidecha",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hidecha/items/155f34a4081cc60d10f3",
+      "publishedAt": "2026-12-01",
+      "tags": [
+        "UiPath",
+        "UiPathAutomationSuite",
+        "eks",
+        "kubernetes"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathAutomationSuite / eks"
     },
     {
       "title": "[調べてみた] 主要RPA 5製品を公式情報で比較した ― 課金単位の違いと、Museの実測で見えた判断力｜Keota",
