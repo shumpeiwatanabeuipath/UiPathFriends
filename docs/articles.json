@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10",
-  "searchWindow": "Qiita / note: 2026-06-10 - 2026-12-10; UiPath official: listed pages as of 2026-12-10",
+  "generatedAt": "2026-12-11",
+  "searchWindow": "Qiita / note: 2026-06-11 - 2026-12-11; UiPath official: listed pages as of 2026-12-11",
   "sources": [
     {
       "label": "Qiita",
@@ -45,6 +45,31 @@
       ],
       "summary": "※最終更新日: 2026-12-10 ※この記事の対象：2026年度（2026年4月〜2027年3月）の試験 UiPath 認定資格 オートメーション デベロッパー アソシエイトの勉強を一通り終えても、Throw と Rethrow、While と Do While、In 引数と",
       "id": "note-note-com-chokuzen-note-n-n5812a77bbe8c-2026-12-10"
+    },
+    {
+      "id": "qiita-a2e4fe45ae9e9d6a1706",
+      "title": "【UiPath】クリップボードから値を取得するアクティビティは、クラシック版は値が入るまで待つが、モダン版は待たない",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/a2e4fe45ae9e9d6a1706",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
+    },
+    {
+      "title": "UiPath（PATH） 年間契約額（ARR）は20億ドル超えの見通し、なのに9月の見通しから2,000万ドル下げた！？｜ハリハラ 株",
+      "author": "dreamy_marten147",
+      "platform": "note",
+      "url": "https://note.com/dreamy_marten147/n/nb4d15b5ba5f2",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "UiPath（ユーアイパス）は、パソコンの定型作業をソフトのロボットに肩代わりさせる「RPA」の大手です。最近は、自分で判断して仕事を進めるAIエージェントを製品に組み込み、CEOは3月の説明会で「エージェントの時代に、4つの強みを持って入った」と話していました。 12月3日（米",
+      "id": "note-note-com-dreamy-marten147-n-nb4d15b5ba5f2-2026-12-10"
     },
     {
       "id": "qiita-3eefd7377a1726e3b874",
@@ -429,6 +454,19 @@
         "C#"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / Maestro / CodedWorkflow"
+    },
+    {
+      "title": "「作業時間90%削減」のAI社員、10か月後。ページに載る成果は、今も自社の見積1件｜本郷喜千",
+      "author": "yoshiyuki_hongoh",
+      "platform": "note",
+      "url": "https://note.com/yoshiyuki_hongoh/n/n1e23515d5fe5",
+      "publishedAt": "2026-11-29",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "AIエージェントで、作業時間は9割減る。2026年1月、そんな数字つきの発表が流れた。日立グループのAIなら、もう何十社もの現場で動いている。そう受け取った人は多いはず。ところが10か月後の今、売り手自身のページを開くと、成果の例は1月と同じ1件のまま。しかも、それは自社の見積の",
+      "id": "note-note-com-yoshiyuki-hongoh-n-n1e23515d5fe5-2026-11-29"
     },
     {
       "id": "qiita-65d93c091eea5a5e7220",
@@ -1089,6 +1127,19 @@
       "id": "note-note-com-clean-broom590-n-nfbb8fd8a9d6a-2026-10-10"
     },
     {
+      "title": "エラー通知がない安心の罠。私が無人処理の一時エラーを再試行で救った話｜自動化｜k-chan",
+      "author": "efficiency_30",
+      "platform": "note",
+      "url": "https://note.com/efficiency_30/n/n56a83ceac918",
+      "publishedAt": "2026-10-10",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "こんにちは、k-chanです。 ある日の夕方、何気なく日次処理の過去ログファイルを覗き込んだとき、背筋がすっと寒くなりました。「エラー通知が一度も届いていないから、完璧に動いている」と信じ込んでいた無人実行スクリプト。しかし、そこには深夜の通信エラーで処理が静かに息絶えている記録",
+      "id": "note-note-com-efficiency-30-n-n56a83ceac918-2026-10-10"
+    },
+    {
       "id": "qiita-62f46a6bcfb9d90f06f5",
       "title": "【UiPath初心者】ターゲットメソッドの種類",
       "author": "Satsuma_Age",
@@ -1539,6 +1590,19 @@
       "id": "note-note-com-keino-jimu-n-n53666436d6b2-2026-09-11"
     },
     {
+      "title": "AI初心者の会社員が、職場の手入力を見て考えた「AIで仕事を変える」ということ｜ななみ＆にいな｜ふたりの日常と4コマ",
+      "author": "large_chives9982",
+      "platform": "note",
+      "url": "https://note.com/large_chives9982/n/nac2d345ab9fd",
+      "publishedAt": "2026-09-10",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "最近、職場で少し気になることがありました。 私の職場では工程管理ソフトが導入されています。 本来なら仕事を効率化するためのソフトだと思うのですが、現場ではあまり評判がよくありません。 しかも、工程の情報を人が手作業で入力しています。 さらに、 「データ入力をする人を新しく雇うらし",
+      "id": "note-note-com-large-chives9982-n-nac2d345ab9fd-2026-09-10"
+    },
+    {
       "title": "自動化を次のステージへ、業務全体を最適化するビジネスオーケストレーション｜UiPath Japan",
       "author": "uipathjapan",
       "platform": "note",
@@ -1576,6 +1640,19 @@
       ],
       "summary": "こんにちは、k-chanです。 業務自動化チームで、目の前にある有償RPAツールのライセンス更新の見積書を見たとき、私は思わず電卓を叩き直しました。 年間約140万円。 未経験からこのチームに異動してきて、それまで当たり前のように動いていたシステムの維持費が、急にズシリと重く感じ",
       "id": "note-note-com-efficiency-30-n-nacae4ded175c-2026-09-08"
+    },
+    {
+      "title": "人間なら普通にクリックできるのにRPAではできない｜dw - dw-dev.com",
+      "author": "dw_dev_com",
+      "platform": "note",
+      "url": "https://note.com/dw_dev_com/n/n173b3db88397",
+      "publishedAt": "2026-09-08",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "RPA、Seleniumでマウスクリックできない RPAを運用していると、ときどき厄介な問題に遭遇します。 「画面は表示されている。人間なら普通にクリックできる。それなのにRPAではクリックできない」 という問題です。 Seleniumでも同じです。 要素は取得できている。 ボタ",
+      "id": "note-note-com-dw-dev-com-n-n173b3db88397-2026-09-08"
     },
     {
       "title": "「AIを使わない自動化」が売れる。UiPath決算に見る企業のAI活用の今｜米国株決算マン2世(米国企業決算から見るビジネス最前線)",
@@ -1654,6 +1731,19 @@
       ],
       "summary": "↑見事にキノコ生えてて面白かった。あんたどっからきたの？ * 昨日の夜のししとうつくねとアボカドを雑にパンに挟んで朝ごはん。 青唐辛子のしょうゆ漬けもちょっとかけて辛さと食べづらさで大変荒々しい朝食になった。 私のSpotifyのお気に入りフォルダには10年以上かけてこさえた1万",
       "id": "note-note-com-chan-naga-n-n74c38dbcee99-2026-09-01"
+    },
+    {
+      "title": "UiPath銘柄分析:9月3日決算で見る3つの数字｜FUTAMI",
+      "author": "2tm",
+      "platform": "note",
+      "url": "https://note.com/2tm/n/n870c8d9e1791",
+      "publishedAt": "2026-09-01",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "基準日：2026年9月1日。株価は8月31日終値18.67ドル（約2,990円）。評価期間は2029年1月期。円換算は1ドル＝160円。 TL;DR（3行で要点） UiPathの株価は5月安値から約2倍になった。いま問うべきは「過去、売られすぎてからの復活」だけではなく、18.6",
+      "id": "note-note-com-2tm-n-n870c8d9e1791-2026-09-01"
     },
     {
       "title": "RPA初心者は何から勉強すればいい？迷わないための学習順番を解説｜RPAエンジニア会社員",
