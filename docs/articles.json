@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11",
-  "searchWindow": "Qiita / note: 2026-06-11 - 2026-12-11; UiPath official: listed pages as of 2026-12-11",
+  "generatedAt": "2026-12-12",
+  "searchWindow": "Qiita / note: 2026-06-12 - 2026-12-12; UiPath official: listed pages as of 2026-12-12",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,46 @@
     }
   ],
   "articles": [
+    {
+      "title": "Gemini Enterprise × ServiceNow UI自動化｜UiPathの現在地と申請カタログ代行スキル実機検証｜スバルヒーロー",
+      "author": "subaru_hero",
+      "platform": "note",
+      "url": "https://note.com/subaru_hero/n/n2a712ad1254f",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "本記事では、生成AI時代におけるRPA市場・UiPathの最新業績とポジション変化を整理した上で、ServiceNow RPA Hubとの棲み分け、さらにGoogle CloudのGemini Enterprise（旧Agentspace / Gemini agent）のスキル（",
+      "id": "note-note-com-subaru-hero-n-n2a712ad1254f-2026-12-12"
+    },
+    {
+      "id": "qiita-63cba9fceeb42a542383",
+      "title": "UiPathのCommunity版で、Maestroを触ってみる①",
+      "author": "saosao885",
+      "platform": "Qiita",
+      "url": "https://qiita.com/saosao885/items/63cba9fceeb42a542383",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "UiPath",
+        "UiPathFriends",
+        "UiPathMaestro"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathFriends / UiPathMaestro"
+    },
+    {
+      "title": "RPAの再来としてのAI ｜若林 英次郎",
+      "author": "wkbyasi",
+      "platform": "note",
+      "url": "https://note.com/wkbyasi/n/na5e8746426e8",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "RPAの再来としてのAI ― 技術と社会の期待 2026年12月11日 ※対話の内容を発言順に整理した記録です。図表は文章化し、一部の回答は要約しています。会話中の検索件数・統計については再検証していません。 【私】 最近RPAて聞かない気がするのですがどうですか 【AI】 確か",
+      "id": "note-note-com-wkbyasi-n-na5e8746426e8-2026-12-11"
+    },
     {
       "title": "ドリル 350 問を作っても 56% でした — Claude Code で準備したけどUiPath新試験に落ちた話｜Komi Lab.",
       "author": "komilab",
