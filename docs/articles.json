@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12",
-  "searchWindow": "Qiita / note: 2026-06-12 - 2026-12-12; UiPath official: listed pages as of 2026-12-12",
+  "generatedAt": "2026-12-13",
+  "searchWindow": "Qiita / note: 2026-06-13 - 2026-12-13; UiPath official: listed pages as of 2026-12-13",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "RPAとAIエージェントの分業が進む。ロボパット・BizRobo!・UiPathの新機能｜morumo7",
+      "author": "morumo7",
+      "platform": "note",
+      "url": "https://note.com/morumo7/n/nc0fd4d10ab74",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "RPA（パソコン操作の自動化ツール）の各社が、「決まった画面操作はRPA、集計や文章作成などの判断はAI」という分業を製品として打ち出しています。既存のロボットをAIから呼び出せるようになる一方、送信や登録まで自動で進まないよう、人の承認を挟む設計が前提です。 書き手：morum",
+      "id": "note-note-com-morumo7-n-nc0fd4d10ab74-2026-12-13"
+    },
     {
       "title": "Gemini Enterprise × ServiceNow UI自動化｜UiPathの現在地と申請カタログ代行スキル実機検証｜スバルヒーロー",
       "author": "subaru_hero",
