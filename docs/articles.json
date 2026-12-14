@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13",
-  "searchWindow": "Qiita / note: 2026-06-13 - 2026-12-13; UiPath official: listed pages as of 2026-12-13",
+  "generatedAt": "2026-12-14",
+  "searchWindow": "Qiita / note: 2026-06-14 - 2026-12-14; UiPath official: listed pages as of 2026-12-14",
   "sources": [
     {
       "label": "Qiita",
@@ -32,6 +32,19 @@
       ],
       "summary": "RPA（パソコン操作の自動化ツール）の各社が、「決まった画面操作はRPA、集計や文章作成などの判断はAI」という分業を製品として打ち出しています。既存のロボットをAIから呼び出せるようになる一方、送信や登録まで自動で進まないよう、人の承認を挟む設計が前提です。 書き手：morum",
       "id": "note-note-com-morumo7-n-nc0fd4d10ab74-2026-12-13"
+    },
+    {
+      "id": "qiita-68aa084b400bf6ff6f3e",
+      "title": "【UiPath】Studio起動時に「ロボットが見つかりませんでした。」と表示されたら【Communityプラン】",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/68aa084b400bf6ff6f3e",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "UiPath",
+        "UiPathAutomationCloud"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathAutomationCloud"
     },
     {
       "title": "Gemini Enterprise × ServiceNow UI自動化｜UiPathの現在地と申請カタログ代行スキル実機検証｜スバルヒーロー",
@@ -72,6 +85,20 @@
       ],
       "summary": "RPAの再来としてのAI ― 技術と社会の期待 2026年12月11日 ※対話の内容を発言順に整理した記録です。図表は文章化し、一部の回答は要約しています。会話中の検索件数・統計については再検証していません。 【私】 最近RPAて聞かない気がするのですがどうですか 【AI】 確か",
       "id": "note-note-com-wkbyasi-n-na5e8746426e8-2026-12-11"
+    },
+    {
+      "id": "qiita-aa4ca770d8ed2eb952c7",
+      "title": "【UiPath】OC画面での「プロセス」は、OData（API）での「Processes」ではない",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/aa4ca770d8ed2eb952c7",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator",
+        "API"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator / API"
     },
     {
       "title": "ドリル 350 問を作っても 56% でした — Claude Code で準備したけどUiPath新試験に落ちた話｜Komi Lab.",
