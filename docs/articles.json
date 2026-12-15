@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14",
-  "searchWindow": "Qiita / note: 2026-06-14 - 2026-12-14; UiPath official: listed pages as of 2026-12-14",
+  "generatedAt": "2026-12-15",
+  "searchWindow": "Qiita / note: 2026-06-15 - 2026-12-15; UiPath official: listed pages as of 2026-12-15",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,31 @@
     }
   ],
   "articles": [
+    {
+      "title": "UiPath Certified Professional Automation Developer Associateの試験内容と合格率｜90分・合格点70%、合格率は公表されていない｜出題数・合格基｜資格試験解説屋さん＠資格勉強アプリ「シカクギア」好評配信中！",
+      "author": "sikakusiken",
+      "platform": "note",
+      "url": "https://note.com/sikakusiken/n/n35cab90c17c5",
+      "publishedAt": "2026-12-15",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "UiPath Certified Professional Automation Developer Associateは、UiPath の開発者向け認定の入口にあたる試験です。形式と出題範囲、合格基準はどうなっているのでしょうか。 この記事では公式の数字を整理し、後半で合格率と",
+      "id": "note-note-com-sikakusiken-n-n35cab90c17c5-2026-12-15"
+    },
+    {
+      "id": "qiita-27b35318e4a6e4574cce",
+      "title": "UiPath Action Centerで使えるアクションの種類まとめ",
+      "author": "hamam",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hamam/items/27b35318e4a6e4574cce",
+      "publishedAt": "2026-12-14",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
+    },
     {
       "title": "RPAとAIエージェントの分業が進む。ロボパット・BizRobo!・UiPathの新機能｜morumo7",
       "author": "morumo7",
@@ -45,6 +70,19 @@
         "UiPathAutomationCloud"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathAutomationCloud"
+    },
+    {
+      "id": "qiita-6dbe82675b47808d494b",
+      "title": "【UiPath】同一プロセス同一ロボットで、タイムトリガーが作る「保留中」は一つまで",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/6dbe82675b47808d494b",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator"
     },
     {
       "title": "Gemini Enterprise × ServiceNow UI自動化｜UiPathの現在地と申請カタログ代行スキル実機検証｜スバルヒーロー",
