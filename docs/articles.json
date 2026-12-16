@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15",
-  "searchWindow": "Qiita / note: 2026-06-15 - 2026-12-15; UiPath official: listed pages as of 2026-12-15",
+  "generatedAt": "2026-12-16",
+  "searchWindow": "Qiita / note: 2026-06-16 - 2026-12-16; UiPath official: listed pages as of 2026-12-16",
   "sources": [
     {
       "label": "Qiita",
@@ -83,6 +83,20 @@
         "UiPathOrchestrator"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator"
+    },
+    {
+      "id": "qiita-0be89bd80a3d675cc4fd",
+      "title": "【UiPath】「新しいレイアウト」でプロセスを削除する【Orchestrator】",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/0be89bd80a3d675cc4fd",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator",
+        "UiPathAutomationCloud"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator / UiPathAutomationCloud"
     },
     {
       "title": "Gemini Enterprise × ServiceNow UI自動化｜UiPathの現在地と申請カタログ代行スキル実機検証｜スバルヒーロー",
@@ -324,6 +338,19 @@
         "UiPath"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
+    },
+    {
+      "title": "UiPath Friends 2026年総まとめ & 2027年に向けて｜Shumpei Watanabe",
+      "author": "shumpei_w",
+      "platform": "note",
+      "url": "https://note.com/shumpei_w/n/nb352158e5ca0",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "みなさん、こんにちは。 渡辺俊平です。(@ShumpeiWatanabe) このnoteでは、UiPath Friendsを中心とした2026年のコミュニティ活動を、数字とエピソードで振り返りつつ、2027年に向けた展望をまとめます。 本記事は、Qiita「UiPathアドベント",
+      "id": "note-note-com-shumpei-w-n-nb352158e5ca0-2026-12-06"
     },
     {
       "id": "qiita-435a09a52f006c1b171c",
