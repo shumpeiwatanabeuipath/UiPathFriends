@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16",
-  "searchWindow": "Qiita / note: 2026-06-16 - 2026-12-16; UiPath official: listed pages as of 2026-12-16",
+  "generatedAt": "2026-12-17",
+  "searchWindow": "Qiita / note: 2026-06-17 - 2026-12-17; UiPath official: listed pages as of 2026-12-17",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,47 @@
     }
   ],
   "articles": [
+    {
+      "id": "qiita-58ecd35bea36b92d61ef",
+      "title": "RPAに関わって9年目のアラフォーが”エージェンティックオートメーション”を「憂い」「楽しむ」",
+      "author": "cheez_RPA",
+      "platform": "Qiita",
+      "url": "https://qiita.com/cheez_RPA/items/58ecd35bea36b92d61ef",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "UiPath",
+        "AgenticAutomation",
+        "Agent",
+        "AI"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / AgenticAutomation / Agent"
+    },
+    {
+      "title": "【UiPath】お金はない。権限もない。それでも私はコーディングエージェントが使いたいんだ！｜shuy",
+      "author": "shuy_oooo",
+      "platform": "note",
+      "url": "https://note.com/shuy_oooo/n/neb693b407c60",
+      "publishedAt": "2026-12-17",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "この記事は UiPath Advent Calendar 2026 の 17日目 の記事です🎄 こんにちは！UiPath Community MVPの shuy です。 note 初投稿です。 いつもは割と真面目なテック記事を書いていますが、今年はクリスマスだし、ちょっとゆるめ",
+      "id": "note-note-com-shuy-oooo-n-neb693b407c60-2026-12-17"
+    },
+    {
+      "title": "「RPA」とは？AIで作るアプリの\"代わりに操作するロボット\"を説明します｜しろ",
+      "author": "shiroiro_ai",
+      "platform": "note",
+      "url": "https://note.com/shiroiro_ai/n/n1ee1b4c3ffd6",
+      "publishedAt": "2026-12-17",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "こんにちは。 人間と話すよりAIと話すことの方が多いしろです。 AIにアプリを作ってもらっていると、 「この作業はRPAで自動化できます」 と言われることがあります。 結論から言うと、RPAは「人がパソコンの画面でやっている操作を、代わりにやってくれるロボット」です。 便利ですが",
+      "id": "note-note-com-shiroiro-ai-n-n1ee1b4c3ffd6-2026-12-17"
+    },
     {
       "title": "AIエージェント時代、世界はどうしようもなく退屈になる｜Fuga",
       "author": "kushiagetarou",
@@ -326,6 +367,20 @@
         "エラーハンドリング"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / エラーハンドリング"
+    },
+    {
+      "id": "qiita-ba682a2a1810ea263365",
+      "title": "【UiPath】Automation Suite 2.2610.0 インストール手順 ～ Linux 編",
+      "author": "hidecha",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hidecha/items/ba682a2a1810ea263365",
+      "publishedAt": "2026-12-07",
+      "tags": [
+        "UiPath",
+        "UiPathAutomationSuite",
+        "Azure"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathAutomationSuite / Azure"
     },
     {
       "title": "UiPath Friends 九州 2026 イベントレポ - みんなで語ろうAIと自動化のこれから｜Shumpei Watanabe",
