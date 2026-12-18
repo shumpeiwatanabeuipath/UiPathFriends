@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17",
-  "searchWindow": "Qiita / note: 2026-06-17 - 2026-12-17; UiPath official: listed pages as of 2026-12-17",
+  "generatedAt": "2026-12-18",
+  "searchWindow": "Qiita / note: 2026-06-18 - 2026-12-18; UiPath official: listed pages as of 2026-12-18",
   "sources": [
     {
       "label": "Qiita",
@@ -86,6 +86,21 @@
       ],
       "summary": "UiPath Certified Professional Automation Developer Associateは、UiPath の開発者向け認定の入口にあたる試験です。形式と出題範囲、合格基準はどうなっているのでしょうか。 この記事では公式の数字を整理し、後半で合格率と",
       "id": "note-note-com-sikakusiken-n-n35cab90c17c5-2026-12-15"
+    },
+    {
+      "id": "qiita-67ad01ca52378eafcd28",
+      "title": "【UiPath】Theobald Xtract Universal を利用した Process Mining へのデータ連携",
+      "author": "Kajiita",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Kajiita/items/67ad01ca52378eafcd28",
+      "publishedAt": "2026-12-15",
+      "tags": [
+        "UiPath",
+        "process",
+        "mining",
+        "Theobald"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / process / mining"
     },
     {
       "id": "qiita-27b35318e4a6e4574cce",
