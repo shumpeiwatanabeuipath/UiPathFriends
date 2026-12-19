@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18",
-  "searchWindow": "Qiita / note: 2026-06-18 - 2026-12-18; UiPath official: listed pages as of 2026-12-18",
+  "generatedAt": "2026-12-19",
+  "searchWindow": "Qiita / note: 2026-06-19 - 2026-12-19; UiPath official: listed pages as of 2026-12-19",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,45 @@
     }
   ],
   "articles": [
+    {
+      "title": "UiPath AI Centerとは？MLパッケージとMLスキルの違いを具体例で解説｜AI情報局トレンドラボ",
+      "author": "ai_info_news",
+      "platform": "note",
+      "url": "https://note.com/ai_info_news/n/n7163cef8e931",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "AmazonのアソシエイトとしてAI情報局は適格販売により収入を得ています。 AIに任せる副業の教科書: 時間がなくても、ゼロから始められる。 (AI情報局) link.amazon 980円 (2026年12月15日 19:51時点 詳しくはこちら) Amazon.co.jpで",
+      "id": "note-note-com-ai-info-news-n-n7163cef8e931-2026-12-20"
+    },
+    {
+      "title": "【UiPath 認定資格 オートメーション デベロッパー アソシエイト】ひっかけ問題100問を一問一答で！「なぜ？」から見分け方まで全問解説｜2026年度版｜脳快ノート",
+      "author": "noukai_note",
+      "platform": "note",
+      "url": "https://note.com/noukai_note/n/n6198163c7ed6",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "※この記事は2026年度の試験を対象としています UiPath 認定資格 オートメーション デベロッパー アソシエイトの勉強を一通り終えても、In 引数と In/Out 引数の向き、ビジネス例外とシステム例外の扱い、Attended ロボットと Unattended ロボットの使",
+      "id": "note-note-com-noukai-note-n-n6198163c7ed6-2026-12-19"
+    },
+    {
+      "title": "【UiPath 認定資格 オートメーション デベロッパー アソシエイト】「あと1点」を取るための○×300問！1問10秒の論点確認で効率的に得点アップ│2026年度版｜合格チャージ↗↗",
+      "author": "goukaku_charge",
+      "platform": "note",
+      "url": "https://note.com/goukaku_charge/n/n13ded4c0a311",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "※この記事の対象：通年で随時受験できるUiPath 認定資格 オートメーション デベロッパー アソシエイト（試験番号 UiPath-ADAv1_JPN） 本書は、UiPath 認定資格 オートメーション デベロッパー アソシエイトの出題範囲から、○×形式の問題を300問収録した問",
+      "id": "note-note-com-goukaku-charge-n-n13ded4c0a311-2026-12-19"
+    },
     {
       "id": "qiita-58ecd35bea36b92d61ef",
       "title": "RPAに関わって9年目のアラフォーが”エージェンティックオートメーション”を「憂い」「楽しむ」",
@@ -436,6 +475,20 @@
       "id": "note-note-com-shumpei-w-n-nb352158e5ca0-2026-12-06"
     },
     {
+      "id": "qiita-6b084669a30f034bb888",
+      "title": "【UiPath】Claude CodeにXAMLを作らせたらフローの線が見えなかった件",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/6b084669a30f034bb888",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "UiPath",
+        "UiPathStudio",
+        "ClaudeCode"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathStudio / ClaudeCode"
+    },
+    {
       "id": "qiita-435a09a52f006c1b171c",
       "title": "【UiPath】「データ テーブルを Excel に書き込み」vs Excelのフィルター",
       "author": "Davoi",
@@ -764,7 +817,7 @@
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathStudio / RPA"
     },
     {
-      "title": "UiPathからPADに移行するには・・UiPath運用思考から抜け出さないとPADは運用できない！｜AIオーケストレーション型経済の提唱者",
+      "title": "UiPathからPADに移行するには・・UiPath運用思考から抜け出さないとPADは運用できない！｜ITフリーランスおやじ｜日本語でつくるDX",
       "author": "clever_macaw346",
       "platform": "note",
       "url": "https://note.com/clever_macaw346/n/n3612b0fab281",
