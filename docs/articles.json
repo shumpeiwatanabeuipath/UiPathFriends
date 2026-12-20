@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19",
-  "searchWindow": "Qiita / note: 2026-06-19 - 2026-12-19; UiPath official: listed pages as of 2026-12-19",
+  "generatedAt": "2026-12-20",
+  "searchWindow": "Qiita / note: 2026-06-20 - 2026-12-20; UiPath official: listed pages as of 2026-12-20",
   "sources": [
     {
       "label": "Qiita",
@@ -32,6 +32,32 @@
       ],
       "summary": "AmazonのアソシエイトとしてAI情報局は適格販売により収入を得ています。 AIに任せる副業の教科書: 時間がなくても、ゼロから始められる。 (AI情報局) link.amazon 980円 (2026年12月15日 19:51時点 詳しくはこちら) Amazon.co.jpで",
       "id": "note-note-com-ai-info-news-n-n7163cef8e931-2026-12-20"
+    },
+    {
+      "id": "qiita-cfd66dba0dd761b4d7ed",
+      "title": "【UiPath】Orchestratorにパブリッシュしたパッケージから、XAMLファイルを取得する",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/cfd66dba0dd761b4d7ed",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator"
+    },
+    {
+      "id": "qiita-3b0284b7675773a6e228",
+      "title": "【UiPath】OC画面上でのプロセスの名前は、空白が表示されない",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/3b0284b7675773a6e228",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator"
     },
     {
       "title": "【UiPath 認定資格 オートメーション デベロッパー アソシエイト】ひっかけ問題100問を一問一答で！「なぜ？」から見分け方まで全問解説｜2026年度版｜脳快ノート",
@@ -154,7 +180,7 @@
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
     },
     {
-      "title": "RPAとAIエージェントの分業が進む。ロボパット・BizRobo!・UiPathの新機能｜morumo7",
+      "title": "RPAとAIエージェントの分業が進む。ロボパット・BizRobo!・UiPathの新機能｜morumo7｜税理士×AI",
       "author": "morumo7",
       "platform": "note",
       "url": "https://note.com/morumo7/n/nc0fd4d10ab74",
