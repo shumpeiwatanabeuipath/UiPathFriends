@@ -21,6 +21,104 @@
   ],
   "articles": [
     {
+      "id": "qiita-d39c06441c3ac9d6830e",
+      "title": "UiPathアドベントカレンダー2026、記事が多くて読む前に自動化したくなった人へ",
+      "author": "Kajiita",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Kajiita/items/d39c06441c3ac9d6830e",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath",
+        "AdventCalendar",
+        "2026",
+        "冬"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / AdventCalendar / 2026"
+    },
+    {
+      "id": "qiita-1deb8b0db5bd8bfcfef5",
+      "title": "【UiPath AAA合格体験記】営業出身・技術知識ほぼゼロから約1か月で資格取得した勉強法",
+      "author": "D_iceK",
+      "platform": "Qiita",
+      "url": "https://qiita.com/D_iceK/items/1deb8b0db5bd8bfcfef5",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath",
+        "資格",
+        "copilot",
+        "生成AI"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / 資格 / copilot"
+    },
+    {
+      "id": "qiita-d44303b1fe5fa16c8d2c",
+      "title": " 【UiPath AAA合格体験記】営業出身・技術知識ほぼゼロから約1か月で合格！Copilotを活用した勉強法",
+      "author": "D_iceK",
+      "platform": "Qiita",
+      "url": "https://qiita.com/D_iceK/items/d44303b1fe5fa16c8d2c",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath",
+        "資格",
+        "copilot",
+        "初心者"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / 資格 / copilot"
+    },
+    {
+      "id": "qiita-c841bfe3c83306e336e1",
+      "title": "【UiPath】ロボットログの保存期間は約30日が上限という話【Automation Cloud】",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/c841bfe3c83306e336e1",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator",
+        "UiPathAutomationCloud"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator / UiPathAutomationCloud"
+    },
+    {
+      "title": "秋池幹雄が山中裕氏に聞く 第268回 ルーマニアの人物と会社――ダチア、UiPath、そして少数株主が勝ち取った「フォンドゥル・プロプリエタテア」｜note④あきいけ幹雄",
+      "author": "cute_eagle3120",
+      "platform": "note",
+      "url": "https://note.com/cute_eagle3120/n/ne1667afee523",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "※本稿は、特定の銘柄や金融商品の売買を推奨するものではありません。 ルーマニアの人物と会社の回です。国民車ダチアは、フランスのルノーに買われて、ヨーロッパで売れる安い車の代表になりました。仕事を自動化するソフトのUiPathは、ブカレストの小さな会社から、ニューヨークに上場しまし",
+      "id": "note-note-com-cute-eagle3120-n-ne1667afee523-2026-12-22"
+    },
+    {
+      "title": "コンサルキャリアday28：即パワハラ上司｜ゆうじ | SAP案件PMOフリーランス",
+      "author": "super_azalea531",
+      "platform": "note",
+      "url": "https://note.com/super_azalea531/n/nb58f9f2bdd64",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "こんにちは、ゆうじです。 自己紹介 ・SIer→コンサル→フリーコンサルの経歴 ・計12年ほどITプロジェクトに従事 ・フリーランス歴は6年 ・最近はセキュリティプロジェクトに参画中 ・二児の父 平和な現場で癒された私は次の現場に配属されました。官公庁系の案件で、既にファームから",
+      "id": "note-note-com-super-azalea531-n-nb58f9f2bdd64-2026-12-22"
+    },
+    {
+      "title": "UiPath でエラーが出たとき、どうする？ VBA の On Error との違いを 5 分で説明します｜Haru Naka",
+      "author": "loyal_dog4501",
+      "platform": "note",
+      "url": "https://note.com/loyal_dog4501/n/na3f71f5f1887",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "この記事で分かること • VBA のエラー処理（On Error）と、UiPath のエラー処理の対応 • エラーを拾う「Try Catch」の基本 • 失敗したときにやり直す「リトライ」の考え方 • エラーのあとに、起動したアプリを閉じる理由 まず、VBA のエラー処理をおさら",
+      "id": "note-note-com-loyal-dog4501-n-na3f71f5f1887-2026-12-22"
+    },
+    {
       "title": "AI予算膨張に悩んでいる方へ：UiPath で実現！〜気まぐれなAI、着実派のRPA、そして従業員が一緒に働くメリット〜｜Kiyoko Kikuchihara (Koko)",
       "author": "kokoderosas",
       "platform": "note",
@@ -45,6 +143,19 @@
       ],
       "summary": "※本記事の過去問は、選考経験者の体験談と公開情報をもとに再構成した想定問題です。 TL;DR UiPathの面接で問われるのは「RPAを知っているか」ではない。「ロボット、AIエージェント、人をどう組み合わせて、業務を最後まで回すか（エージェンティックオートメーション）」を、顧客",
       "id": "note-note-com-lovely-lotus4471-n-nff5834e43cb9-2026-12-21"
+    },
+    {
+      "id": "qiita-1aceef89abaf98fc3790",
+      "title": "【UiPath】Orchestratorのログ検索では、検索できない文字がある",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/1aceef89abaf98fc3790",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "UiPath",
+        "UiPathOrchestrator"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathOrchestrator"
     },
     {
       "title": "UiPath AI Centerとは？MLパッケージとMLスキルの違いを具体例で解説｜AI情報局トレンドラボ",
@@ -934,7 +1045,7 @@
       "id": "note-note-com-cute-stilt28-n-n3098137b1da8-2026-11-17"
     },
     {
-      "title": "「AI活用を組織レベルで成果につなげる現実解」副社長・中山が示すAI活用の本質｜UiPath Japan",
+      "title": "「AI活用を組織レベルで成果につなげる現実解」企業変革歴30年の副社長・中山が示すAI活用の本質｜UiPath Japan",
       "author": "uipathjapan",
       "platform": "note",
       "url": "https://note.com/uipathjapan/n/n2f712940e904",
