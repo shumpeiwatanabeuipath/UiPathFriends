@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20",
-  "searchWindow": "Qiita / note: 2026-06-20 - 2026-12-20; UiPath official: listed pages as of 2026-12-20",
+  "generatedAt": "2026-12-22",
+  "searchWindow": "Qiita / note: 2026-06-22 - 2026-12-22; UiPath official: listed pages as of 2026-12-22",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,32 @@
     }
   ],
   "articles": [
+    {
+      "title": "AI予算膨張に悩んでいる方へ：UiPath で実現！〜気まぐれなAI、着実派のRPA、そして従業員が一緒に働くメリット〜｜Kiyoko Kikuchihara (Koko)",
+      "author": "kokoderosas",
+      "platform": "note",
+      "url": "https://note.com/kokoderosas/n/na4048226931f",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "この記事は UiPath アドベントカレンダー 2026 の20日目の記事です。 UiPath アドベントカレンダーに参加されている皆さんの記事も、ぜひお楽しみください。 https://qiita.com/advent-calendar/2026/uipath こんにちは、Ui",
+      "id": "note-note-com-kokoderosas-n-na4048226931f-2026-12-21"
+    },
+    {
+      "title": "【中途向け】UiPath 面接過去問48問（法人営業／ソリューションエンジニア・プリセールス／カスタマーサクセス）｜Taka_元GAFA起業家",
+      "author": "lovely_lotus4471",
+      "platform": "note",
+      "url": "https://note.com/lovely_lotus4471/n/nff5834e43cb9",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "※本記事の過去問は、選考経験者の体験談と公開情報をもとに再構成した想定問題です。 TL;DR UiPathの面接で問われるのは「RPAを知っているか」ではない。「ロボット、AIエージェント、人をどう組み合わせて、業務を最後まで回すか（エージェンティックオートメーション）」を、顧客",
+      "id": "note-note-com-lovely-lotus4471-n-nff5834e43cb9-2026-12-21"
+    },
     {
       "title": "UiPath AI Centerとは？MLパッケージとMLスキルの違いを具体例で解説｜AI情報局トレンドラボ",
       "author": "ai_info_news",
@@ -1056,6 +1082,21 @@
       "author": "hataraku_hito",
       "platform": "Qiita",
       "url": "https://qiita.com/hataraku_hito/items/a3dd69bd4197e225f458",
+      "publishedAt": "2026-11-05",
+      "tags": [
+        "UiPath",
+        "RPA",
+        "自動化",
+        "初心者"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / RPA / 自動化"
+    },
+    {
+      "id": "qiita-2fc9f955fa90df9f18fe",
+      "title": "UiPathで簡単な自動化を作ってみた",
+      "author": "hataraku_hito",
+      "platform": "Qiita",
+      "url": "https://qiita.com/hataraku_hito/items/2fc9f955fa90df9f18fe",
       "publishedAt": "2026-11-05",
       "tags": [
         "UiPath",
