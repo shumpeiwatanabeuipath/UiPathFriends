@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22",
-  "searchWindow": "Qiita / note: 2026-06-22 - 2026-12-22; UiPath official: listed pages as of 2026-12-22",
+  "generatedAt": "2026-12-23",
+  "searchWindow": "Qiita / note: 2026-06-23 - 2026-12-23; UiPath official: listed pages as of 2026-12-23",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "ChatGPTとSUNOで資格試験を攻略！生成AI時代の新しい勉強法｜監督さん",
+      "author": "kantokusan",
+      "platform": "note",
+      "url": "https://note.com/kantokusan/n/nab937f281322",
+      "publishedAt": "2026-12-23",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "今年初めに UiPath Agentic Automation Associate を受験し、予想外の高得点で合格しました。まさに青天の霹靂。 正直なところ、この試験はプロンプト作成など、一般的な生成AIの知識があれば何とかなるのでは？という気がしていました。 趣味？の動画制作で",
+      "id": "note-note-com-kantokusan-n-nab937f281322-2026-12-23"
+    },
     {
       "id": "qiita-d39c06441c3ac9d6830e",
       "title": "UiPathアドベントカレンダー2026、記事が多くて読む前に自動化したくなった人へ",
@@ -117,6 +130,30 @@
       ],
       "summary": "この記事で分かること • VBA のエラー処理（On Error）と、UiPath のエラー処理の対応 • エラーを拾う「Try Catch」の基本 • 失敗したときにやり直す「リトライ」の考え方 • エラーのあとに、起動したアプリを閉じる理由 まず、VBA のエラー処理をおさら",
       "id": "note-note-com-loyal-dog4501-n-na3f71f5f1887-2026-12-22"
+    },
+    {
+      "id": "qiita-2511ee51d7ff1a5928a1",
+      "title": "【第2回】PDDから実装へ：SDDとADDを更新してCoding Agentに渡す",
+      "author": "dlrudqls99",
+      "platform": "Qiita",
+      "url": "https://qiita.com/dlrudqls99/items/2511ee51d7ff1a5928a1",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
+    },
+    {
+      "id": "qiita-21f1a0d0bdcd41b947ab",
+      "title": "【第3回】Map of Workを育てる：業務変更を設計と実装に反映する",
+      "author": "dlrudqls99",
+      "platform": "Qiita",
+      "url": "https://qiita.com/dlrudqls99/items/21f1a0d0bdcd41b947ab",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "UiPath"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath"
     },
     {
       "title": "AI予算膨張に悩んでいる方へ：UiPath で実現！〜気まぐれなAI、着実派のRPA、そして従業員が一緒に働くメリット〜｜Kiyoko Kikuchihara (Koko)",
@@ -236,6 +273,34 @@
         "AI"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / AgenticAutomation / Agent"
+    },
+    {
+      "id": "qiita-0ae81819829fd77fad64",
+      "title": "【UiPath】UiPath のコーディングエージェントで RPA 開発はこう変わった ── 市民開発で Studio を選んだ理由",
+      "author": "mt_nakaubot",
+      "platform": "Qiita",
+      "url": "https://qiita.com/mt_nakaubot/items/0ae81819829fd77fad64",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "UiPath",
+        "UiPathStudio",
+        "コーディングエージェント",
+        "市民開発"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathStudio / コーディングエージェント"
+    },
+    {
+      "title": "エージェンティックになれない私たち〜RPAがレガシーになる日〜｜Fuga",
+      "author": "kushiagetarou",
+      "platform": "note",
+      "url": "https://note.com/kushiagetarou/n/nc59a1c100306",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "本記事は、UiPath Advent Calendar 2026 シリーズ2の18日目の記事です。 昨日に引き続き、私が担当します。 昨日の記事はこちら。 はじめに 普段はITコンサルタントとして、業務改革やシステム構想、自動化などの支援をしています。 昨年のUiPath Adv",
+      "id": "note-note-com-kushiagetarou-n-nc59a1c100306-2026-12-18"
     },
     {
       "title": "【UiPath】お金はない。権限もない。それでも私はコーディングエージェントが使いたいんだ！｜shuy",
@@ -531,7 +596,7 @@
     },
     {
       "id": "qiita-604c0d34852d3c716fa5",
-      "title": "UiPath Cartographerで業務ヒアリングからPDDを作る：備品修理申請のAS-IS／TO-BE",
+      "title": "【第1回】UiPath Cartographerで業務ヒアリングからPDDを作る：備品修理申請のAS-IS／TO-BE",
       "author": "dlrudqls99",
       "platform": "Qiita",
       "url": "https://qiita.com/dlrudqls99/items/604c0d34852d3c716fa5",
