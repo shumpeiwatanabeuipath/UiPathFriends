@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24",
-  "searchWindow": "Qiita / note: 2026-06-24 - 2026-12-24; UiPath official: listed pages as of 2026-12-24",
+  "generatedAt": "2026-12-25",
+  "searchWindow": "Qiita / note: 2026-06-25 - 2026-12-25; UiPath official: listed pages as of 2026-12-25",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,71 @@
     }
   ],
   "articles": [
+    {
+      "id": "qiita-0d1ed4a21e35c54ebcac",
+      "title": "【UiPath】デバッグ実行中に変数の値を変えるには",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/0d1ed4a21e35c54ebcac",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "UiPath",
+        "debug"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / debug"
+    },
+    {
+      "id": "qiita-4646e1cc0f9bfa9f1de6",
+      "title": "【UiPath】リトライスコープ（Retry Scope）の「ビジネス例外でのリトライを停止」とは",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/4646e1cc0f9bfa9f1de6",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "UiPath",
+        "エラーハンドリング"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / エラーハンドリング"
+    },
+    {
+      "id": "qiita-955aed093ebec995f3a8",
+      "title": "【UiPath】変数の型を選ぶ際のちょっとした時短テクニック",
+      "author": "Davoi",
+      "platform": "Qiita",
+      "url": "https://qiita.com/Davoi/items/955aed093ebec995f3a8",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "UiPath",
+        "UiPathStudio"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathStudio"
+    },
+    {
+      "title": "AI自動化ツールの選び方｜無料枠・日本語・データ管理で比べる（2026年版）｜AIpedia｜AIツール比較",
+      "author": "ai_pedias",
+      "platform": "note",
+      "url": "https://note.com/ai_pedias/n/n4a6cf2ecd82e",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "AI自動化ツールでできることと、最初に見る3点 AI自動化ツールは、アプリ間のデータ連携や業務の手順を自動で動かす仕組みです。たとえば、届いたメールをAIが要約してSlackに知らせる使い方があります。フォームの入力内容をデータベースに保存することもできます。 AIpediaは、",
+      "id": "note-note-com-ai-pedias-n-n4a6cf2ecd82e-2026-12-25"
+    },
+    {
+      "title": "UiPath で Outlook からメールを自動送信する：VBA の CreateItem との比較｜Haru Naka",
+      "author": "loyal_dog4501",
+      "platform": "note",
+      "url": "https://note.com/loyal_dog4501/n/n82a92d242cb4",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "この記事で分かること • VBA でメールを送る書き方と、UiPath の設定項目の対応 • メール送信の基本の作り方 • 添付ファイルをつける方法とつまずきやすい点 やりたいこと 「毎朝、集計した Excel を添付して、決まった宛先にメールを送る」。自動化したい業務の定番です",
+      "id": "note-note-com-loyal-dog4501-n-n82a92d242cb4-2026-12-25"
+    },
     {
       "id": "qiita-a63b903609895e482f71",
       "title": "【UiPath】無くそう！不要なパラメータ設定【URL編】",
