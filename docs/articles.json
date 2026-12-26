@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25",
-  "searchWindow": "Qiita / note: 2026-06-25 - 2026-12-25; UiPath official: listed pages as of 2026-12-25",
+  "generatedAt": "2026-12-26",
+  "searchWindow": "Qiita / note: 2026-06-26 - 2026-12-26; UiPath official: listed pages as of 2026-12-26",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "RPA技術者が感じた恐怖の世界｜ITフリーランスおやじ｜日本語でつくるDX",
+      "author": "clever_macaw346",
+      "platform": "note",
+      "url": "https://note.com/clever_macaw346/n/nc13da8b6cd2d",
+      "publishedAt": "2026-12-26",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "長年、RPAで食べてきた。 その私は、ずっとこう思っていた。 RPAの寿命は、あと5年くらいだろう、と。 ブラウザの仕事は、AIに置き換わっていく。 でも、デスクトップの古い業務ソフトの操作は、さすがに残る。 大企業がレガシーなシステムから抜け出さない限り、RPAの出番はある。そ",
+      "id": "note-note-com-clever-macaw346-n-nc13da8b6cd2d-2026-12-26"
+    },
     {
       "id": "qiita-0d1ed4a21e35c54ebcac",
       "title": "【UiPath】デバッグ実行中に変数の値を変えるには",
