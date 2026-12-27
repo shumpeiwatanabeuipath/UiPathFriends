@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26",
-  "searchWindow": "Qiita / note: 2026-06-26 - 2026-12-26; UiPath official: listed pages as of 2026-12-26",
+  "generatedAt": "2026-12-27",
+  "searchWindow": "Qiita / note: 2026-06-27 - 2026-12-27; UiPath official: listed pages as of 2026-12-27",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "id": "qiita-868b43b8d8dd8c12955f",
+      "title": "UiPath Autopilotは初見でRPA画面クイズ10問を解けるのか？",
+      "author": "myoshidan",
+      "platform": "Qiita",
+      "url": "https://qiita.com/myoshidan/items/868b43b8d8dd8c12955f",
+      "publishedAt": "2026-12-27",
+      "tags": [
+        "UiPath",
+        "UiPathAutopilot"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / UiPathAutopilot"
+    },
     {
       "title": "RPA技術者が感じた恐怖の世界｜ITフリーランスおやじ｜日本語でつくるDX",
       "author": "clever_macaw346",
@@ -1184,6 +1197,19 @@
         "VSCode"
       ],
       "summary": "Qiitaに投稿されたUiPath関連記事。UiPath / VSCode"
+    },
+    {
+      "title": "パワーソリューションズ（4450）経常利益は2期連続最高益・営業利益34％上方修正なのに純利益は据え置き──UiPathライセンス減損1.4億円の読み方｜kabuya",
+      "author": "kabuya",
+      "platform": "note",
+      "url": "https://note.com/kabuya/n/n72fca6d6c943",
+      "publishedAt": "2026-11-28",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "最高益なのに、最終利益だけが動かない 2026年11月26日の引け後、パワーソリューションズ（4450）が通期の業績予想を上方修正しました。 売上高は100億円から102億2,000万円へ。 営業利益は5億1,600万円から6億9,400万円へ、34.5％の上方修正です。 経常利",
+      "id": "note-note-com-kabuya-n-n72fca6d6c943-2026-11-28"
     },
     {
       "id": "qiita-1efb1b325338c1547d15",
