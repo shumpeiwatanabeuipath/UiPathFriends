@@ -21,6 +21,34 @@
   ],
   "articles": [
     {
+      "id": "qiita-fc7a174a6a4af3c10069",
+      "title": "【事例解説】UiPathからPower Automateへの移行プロジェクト：既存RPAボットの棚卸しからAPIファースト自動化基盤最適化までの実践アプローチ",
+      "author": "devpriyam08",
+      "platform": "Qiita",
+      "url": "https://qiita.com/devpriyam08/items/fc7a174a6a4af3c10069",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "UiPath",
+        "UiPathからPowerAutomateへ",
+        "PowerAutomate移行プロジェクト",
+        "UiPathtoPowerAutomate"
+      ],
+      "summary": "Qiitaに投稿されたUiPath関連記事。UiPathからPowerAutomateへ / PowerAutomate移行プロジェクト / UiPathtoPowerAutomate"
+    },
+    {
+      "title": "【2026年版】UiPath Certified Professional Automation Developer Associate 直前○×クイズ 出るとこだけ350問 無料サンプル5問付き・全問｜資格試験解説屋さん＠資格勉強アプリ「シカクギア」好評配信中！",
+      "author": "sikakusiken",
+      "platform": "note",
+      "url": "https://note.com/sikakusiken/n/nb07d0ba38fa8",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "UiPath Certified Professional Automation Developer Associate は業務を自動化する開発の基礎力を認定する試験で、合格点は70%です。直前の総ざらい用の○×問題350問（重要150問＋要点200問）から、お試し5問を紹介しま",
+      "id": "note-note-com-sikakusiken-n-nb07d0ba38fa8-2026-12-29"
+    },
+    {
       "title": "【UiPath】RPAにもコーディングエージェントがやってきた｜miyag",
       "author": "miya_gis",
       "platform": "note",
@@ -45,6 +73,19 @@
       ],
       "summary": "他社のRPAから、Power Automate for desktop（以下PAD）や他のRPAにリプレイスしたい。 そう思ったとき、すぐ作り替えを始めると、たぶん途中で困ります。 先に見るのは「残す仕事」「動かし方」「中身」「切り替え方」です。 WinActor、UiPath、",
       "id": "note-note-com-hanuri-free-n-nd248171f6c11-2026-12-28"
+    },
+    {
+      "title": "年末版。2020〜2024年 主要IPOの過去と現在｜上場直後の熱狂と、その後｜米国株IPO情報",
+      "author": "pure_moose7952",
+      "platform": "note",
+      "url": "https://note.com/pure_moose7952/n/n6e48ed411dda",
+      "publishedAt": "2026-12-28",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "今回の要点 2020〜2024年の主要IPOから29銘柄を選び、公開価格（直接上場は参照価格）と2026年12月24日終値を比べました。公開価格を上回っているのは23銘柄、下回っているのは6銘柄です。 最も上昇したのはPalantir（PLTR）で参照価格比+2,771.2%。最",
+      "id": "note-note-com-pure-moose7952-n-n6e48ed411dda-2026-12-28"
     },
     {
       "id": "qiita-868b43b8d8dd8c12955f",
