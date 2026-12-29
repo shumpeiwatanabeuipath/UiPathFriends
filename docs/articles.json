@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27",
-  "searchWindow": "Qiita / note: 2026-06-27 - 2026-12-27; UiPath official: listed pages as of 2026-12-27",
+  "generatedAt": "2026-12-29",
+  "searchWindow": "Qiita / note: 2026-06-29 - 2026-12-29; UiPath official: listed pages as of 2026-12-29",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,32 @@
     }
   ],
   "articles": [
+    {
+      "title": "【UiPath】RPAにもコーディングエージェントがやってきた｜miyag",
+      "author": "miya_gis",
+      "platform": "note",
+      "url": "https://note.com/miya_gis/n/n22fb397d97c1",
+      "publishedAt": "2026-12-28",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "はじめに この投稿は、RPAツール「UiPath」の コーディングエージェント について「個人的に」記載したものです。今回は序章として背景の話をします。 ソフトウェア開発の世界で起きた「波」 AIコーディングが流行りだしたのは、2025年の初め。Andrej Karpathy氏が",
+      "id": "note-note-com-miya-gis-n-n22fb397d97c1-2026-12-28"
+    },
+    {
+      "title": "他社RPAからPADへ移行する前に確認したい10項目｜はぬり",
+      "author": "hanuri_free",
+      "platform": "note",
+      "url": "https://note.com/hanuri_free/n/nd248171f6c11",
+      "publishedAt": "2026-12-28",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "他社のRPAから、Power Automate for desktop（以下PAD）や他のRPAにリプレイスしたい。 そう思ったとき、すぐ作り替えを始めると、たぶん途中で困ります。 先に見るのは「残す仕事」「動かし方」「中身」「切り替え方」です。 WinActor、UiPath、",
+      "id": "note-note-com-hanuri-free-n-nd248171f6c11-2026-12-28"
+    },
     {
       "id": "qiita-868b43b8d8dd8c12955f",
       "title": "UiPath Autopilotは初見でRPA画面クイズ10問を解けるのか？",
