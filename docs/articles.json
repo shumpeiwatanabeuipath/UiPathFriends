@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29",
-  "searchWindow": "Qiita / note: 2026-06-29 - 2026-12-29; UiPath official: listed pages as of 2026-12-29",
+  "generatedAt": "2026-12-30",
+  "searchWindow": "Qiita / note: 2026-06-30 - 2026-12-30; UiPath official: listed pages as of 2026-12-30",
   "sources": [
     {
       "label": "Qiita",
@@ -20,6 +20,19 @@
     }
   ],
   "articles": [
+    {
+      "title": "年末年始明けの経理が最初にやる照合チェック5つ｜年またぎで「合わない」を増やさない｜なかちゃん",
+      "author": "ample_puma3767",
+      "platform": "note",
+      "url": "https://note.com/ample_puma3767/n/n37b4fc00796f",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "UiPath",
+        "note"
+      ],
+      "summary": "年末年始明け、久しぶりに照合を始めると「合わない」がいつもより多く出ることがあります。 原因は、休みの間にデータが増えたことだけではありません。年が変わることで、日付やファイルの扱いがいつもと少しずれるからです。 年明け最初の照合で、私が先に確認する5つをまとめます。どれも数分で",
+      "id": "note-note-com-ample-puma3767-n-n37b4fc00796f-2026-12-30"
+    },
     {
       "id": "qiita-fc7a174a6a4af3c10069",
       "title": "【事例解説】UiPathからPower Automateへの移行プロジェクト：既存RPAボットの棚卸しからAPIファースト自動化基盤最適化までの実践アプローチ",
